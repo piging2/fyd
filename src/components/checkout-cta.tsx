@@ -58,10 +58,12 @@ const UNAVAILABLE = "Checkout is unavailable right now. Use the contact form and
 export function CheckoutButton({
   offerKey,
   label,
+  note,
   fallback = "none",
 }: {
   offerKey: CheckoutOfferKey;
   label: string;
+  note?: string;
   fallback?: "none" | "contact";
 }) {
   const status = useCheckoutStatus();
@@ -98,6 +100,7 @@ export function CheckoutButton({
         {busy ? "Opening checkout..." : label}
       </button>
       {error ? <span className="mt-2 block text-sm text-text-muted">{error}</span> : null}
+      {note ? <span className="mt-2 block text-sm text-text-muted">{note}</span> : null}
     </span>
   );
 }
@@ -181,6 +184,12 @@ export function HostedPlanCheckout() {
         </button>
       </p>
       {error ? <p className="mt-2 text-sm text-text-muted">{error}</p> : null}
+      <p className="mt-2 text-sm text-text-muted">
+        30-day money-back guarantee. One email gets a full refund.{" "}
+        <Link href="#guarantee" className="font-medium text-honey-text underline-offset-4 hover:underline">
+          Full terms
+        </Link>
+      </p>
     </div>
   );
 }

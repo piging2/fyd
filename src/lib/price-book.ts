@@ -52,6 +52,37 @@ export const PINGFYD_PRICE_TERMS = {
 
 export type PriceBookTermId = keyof typeof PINGFYD_PRICE_TERMS;
 
+/**
+ * The scoped money-back guarantee, as ruled 2026-11-28 on the owner's
+ * words and the guarantee structure research. The window is
+ * moneyBackGuaranteeDays above. Full terms are published on /tiers.
+ */
+export const PINGFYD_GUARANTEE = {
+  /** Refund deduction basis for high-ticket cancellations: the published Concierge hourly rate. */
+  deductionHourlyRate: 250,
+  hosted: {
+    form: "full-refund-inside-window",
+    annualAfterWindow: "unused-full-months-refunded-in-cash",
+    domainRegisteredForBuyer: "registration-cost-deducted-domain-kept",
+  },
+  highTicket: {
+    missedDeliverable: "full-refund-of-the-missed-milestone",
+    cancellation: "refund-minus-logged-hours-at-the-deduction-rate",
+    deductionCap: "never-exceeds-the-amount-paid",
+    killFee: false,
+    acceptedMilestones: "earned-on-acceptance",
+  },
+  deposit: {
+    earnedOn: "delivery-of-logged-hours",
+    unusedBalance: "refundable-in-cash-on-request-at-any-time",
+  },
+  payPerUse: {
+    status: "candidate-tier-not-adopted",
+    untilDelivery: "full-refund",
+    onAcceptance: "earned",
+  },
+} as const;
+
 export function priceBookTerm(id: PriceBookTermId): number {
   return PINGFYD_PRICE_TERMS[id];
 }

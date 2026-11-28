@@ -195,7 +195,7 @@ export default function TiersPage() {
                 </Link>
               </p>
               <p className="mt-4">
-                <CheckoutButton offerKey="concierge-deposit" label={`Hold your place with a ${formatPrice(priceBookTerm("waitlistDeposit"))} deposit`} />
+                <CheckoutButton offerKey="concierge-deposit" label={`Hold your place with a ${formatPrice(priceBookTerm("waitlistDeposit"))} deposit`} note="Unused deposit balance is refundable on request at any time." />
               </p>
             </div>
           </div>
@@ -243,6 +243,26 @@ export default function TiersPage() {
                 <tr className="border-t border-border"><th scope="row" className="py-3 pr-4 text-left font-medium text-text">Getting started</th><td className="px-4 py-3">Take the open core and the library</td><td className="px-4 py-3">Checkout on this page, or start from the contact form</td><td className="py-3 pl-4">A free conversation first</td></tr>
               </tbody>
             </table>
+          </div>
+        </Container>
+      </Section>
+
+      <Section id="guarantee">
+        <Container className="max-w-4xl">
+          <h2 className="text-2xl font-bold text-text">The guarantee, in full</h2>
+          <div className="mt-6 space-y-6 text-text-muted">
+            <div>
+              <h3 className="font-semibold text-text">Hosted DIY</h3>
+              <p className="mt-2">Hosted DIY plans carry a 30-day money-back guarantee. Within 30 days of any charge, email us and we refund that charge in full through Stripe to your original payment method. If we registered a domain for you, its registration cost is deducted and the domain stays yours. After 30 days, monthly plans end at the close of the paid period; annual plans refund the unused full months at the rate you paid.</p>
+            </div>
+            <div>
+              <h3 className="font-semibold text-text">Builds and the AI Workspace</h3>
+              <p className="mt-2">Every Build and AI Workspace engagement starts with named milestones: the deliverables and the delivery date for each one, in writing, before work begins. If we miss a promised deliverable or date, you may cancel that milestone and everything after it, and what you paid for the missed milestone comes back in full. If you cancel for any other reason within 30 days of purchase, we refund what you paid minus the hours we have actually worked, billed at our standard rate of $250 per hour and shown to you in an itemized statement from our work log. The deduction never exceeds what you paid, and there is no cancellation fee on top of it. Milestones you have accepted are earned. Work you have paid for after any refund settles is yours to keep and use; work covered by a refund is licensed only while paid for, and hosted services end if that portion is refunded. To claim, email us within 30 days of purchase. We send the itemized statement within 5 business days and issue the refund through Stripe to your original payment method.</p>
+            </div>
+            <div>
+              <h3 className="font-semibold text-text">The Concierge deposit</h3>
+              <p className="mt-2">Your deposit buys a block of our time at $250 per hour. Hours we work are logged, delivered, and earned. Any part of your deposit we have not worked is yours back on request, refunded through Stripe, at any time.</p>
+            </div>
           </div>
         </Container>
       </Section>

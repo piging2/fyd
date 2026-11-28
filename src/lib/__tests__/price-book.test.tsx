@@ -1,6 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import TiersPage, { metadata } from "@/app/tiers/page";
-import { PINGFYD_PRICE_BOOK, PINGFYD_PRICE_TERMS, formatPrice, priceBookOffer, priceBookTerm } from "@/lib/price-book";
+import { PINGFYD_GUARANTEE, PINGFYD_PRICE_BOOK, PINGFYD_PRICE_TERMS, formatPrice, priceBookOffer, priceBookTerm } from "@/lib/price-book";
 import { buildPingFydOffersJsonLd } from "@/lib/structured-data";
 
 const LOCKED: Array<[string, string, number, string, string]> = [
@@ -47,6 +47,14 @@ describe("price book single source", () => {
       moneyBackGuaranteeDays: 30,
     });
     expect(priceBookTerm("workspaceSetupFrom")).toBe(7000);
+  });
+
+  it("the guarantee record carries the ruled scoped terms", () => {
+    expect(PINGFYD_GUARANTEE.deductionHourlyRate).toBe(priceBookTerm("overageHourly"));
+    expect(PINGFYD_GUARANTEE.highTicket.killFee).toBe(false);
+    expect(PINGFYD_GUARANTEE.highTicket.cancellation).toContain("minus-logged-hours");
+    expect(PINGFYD_GUARANTEE.deposit.unusedBalance).toContain("at-any-time");
+    expect(PINGFYD_GUARANTEE.hosted.annualAfterWindow).toContain("cash");
   });
 
   it("the /tiers metadata and secondary figures render from the module", () => {
