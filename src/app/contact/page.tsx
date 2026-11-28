@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Container, Section, SectionHeading } from "@/components/section";
+import { Container, Section } from "@/components/section";
+import { LetsTalkHeading } from "@/components/lets-talk-heading";
 import { CTASection } from "@/components/cta-section";
 import { PingWordmark } from "@/components/ping-wordmark";
 import { getTenant } from "@/lib/tenant-config";
@@ -51,13 +52,7 @@ export default function ContactPage() {
             <div className="mb-6 flex items-center gap-3">
               <PingWordmark />
             </div>
-            <SectionHeading
-              headingLevel="h1"
-              eyebrow={<span className="text-honey">Contact</span>}
-              title={<span className="text-text-on-dark">Let&apos;s talk about your business</span>}
-              description={<span className="text-text-on-dark/90">PingFyd is a consultancy, not a software signup. Tell us how your business runs and we will tell you honestly whether AI can help, and where.</span>}
-              descriptionColor="text-text-on-dark/90"
-            />
+            <LetsTalkHeading headingLevel="h1" />
             <dl className="mt-8 space-y-4 text-text-on-dark">
               {tenant.contact.facebook && (
                 <div>

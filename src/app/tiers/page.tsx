@@ -6,6 +6,8 @@ import { buttonVariants } from "@/components/ui/button";
 import { buildItemListJsonLd, buildPingFydOffersJsonLd } from "@/lib/structured-data";
 import { formatPrice, priceBookOffer, priceBookTerm } from "@/lib/price-book";
 import { FaqSection } from "@/components/faq-section";
+import { CheckoutButton, HostedPlanCheckout } from "@/components/checkout-cta";
+import { LetsTalkHeading } from "@/components/lets-talk-heading";
 import { BUYING_FAQ_ITEMS } from "@/lib/buying-faq";
 import { getTenant } from "@/lib/tenant-config";
 import { cn } from "@/lib/utils";
@@ -124,6 +126,7 @@ export default function TiersPage() {
 
             <div id="hosted" className="mt-12 border-t border-border pt-10 md:mt-0 md:border-l md:border-t-0 md:pl-8 md:pt-0">
               <h2 className="text-sm font-semibold uppercase tracking-[0.12em] text-text">Tier 2 · Hosted DIY</h2>
+              <p className="mt-3"><span className="inline-flex items-center rounded-full bg-honey px-3 py-1 text-xs font-bold uppercase tracking-wide text-honey-foreground">Best value</span></p>
               <p className="mt-4 text-4xl font-bold text-text">{formatPrice(priceBookOffer("hosted-launch").price)}<span className="text-base font-medium text-text-muted"> / mo</span></p>
               <p className="mt-1 text-sm text-text-muted">
                 Launch: {formatPrice(priceBookOffer("hosted-launch").price)}/mo or {formatPrice(priceBookTerm("hostedLaunchAnnual"))}/yr (two months free). Growth: {formatPrice(priceBookOffer("hosted-growth").price)}/mo or {formatPrice(priceBookTerm("hostedGrowthAnnual"))}/yr, up to 3 sites,
@@ -131,6 +134,7 @@ export default function TiersPage() {
                 its own hours, and its own phone number, so a customer never lands on the other
                 town's facts.
               </p>
+              <p className="mt-3 text-[15px] font-medium text-text">Launch works out to less than a dollar a day, with hosting, backups, and updates handled.</p>
               <p className="mt-4 text-[15px] text-text-muted"><span className="font-medium text-text">For:</span> owners who will run it themselves and want the machinery handled. <span className="font-medium text-text">Outcome:</span> your site live on managed hosting, carrying your services, hours, and phone in words a customer and an answer engine can read, your hours and phone printed the same everywhere, every inquiry captured in one inbox with attribution, support by ticket.</p>
               <p className="mt-6 text-sm font-medium text-text">Everything in Self-Hosted, plus:</p>
               <List items={[
@@ -151,15 +155,11 @@ export default function TiersPage() {
               <p className="mt-6 text-sm font-medium text-text">What happens next</p>
               <ol className="mt-2 list-decimal space-y-1 pl-5 text-[15px] text-text-muted">
                 <li>We read what a customer finds today: your listing, the site it points to, your hours and phone. If the link points at a directory page or the wrong business, you hear it from us first, in plain terms.</li>
-                <li>Start from the contact form.</li>
+                <li>Start from the checkout above or the contact form.</li>
                 <li>Your site is generated from your verified profile and placed on managed hosting.</li>
                 <li>You edit and run it day to day; tickets bring async support on a next business day target.</li>
               </ol>
-              <p className="mt-8">
-                <Link href="/contact" className={cn(buttonVariants({ variant: "primary" }), "bg-honey text-honey-foreground shadow-warm hover:bg-honey-hover")}>
-                  Start Hosted DIY
-                </Link>
-              </p>
+              <HostedPlanCheckout />
             </div>
 
             <div id="concierge" className="mt-12 border-t border-border pt-10 md:mt-0 md:border-l md:border-t-0 md:pl-8 md:pt-0">
@@ -192,6 +192,9 @@ export default function TiersPage() {
                 <Link href="/contact" className="font-medium text-honey-text underline-offset-4 hover:underline">
                   Ask about Concierge
                 </Link>
+              </p>
+              <p className="mt-4">
+                <CheckoutButton offerKey="concierge-deposit" label={`Hold your place with a ${formatPrice(priceBookTerm("waitlistDeposit"))} deposit`} />
               </p>
             </div>
           </div>
@@ -236,7 +239,7 @@ export default function TiersPage() {
                 <tr className="border-t border-border"><th scope="row" className="py-3 pr-4 text-left font-medium text-text">Support</th><td className="px-4 py-3">Community support</td><td className="px-4 py-3">Async tickets, next business day target</td><td className="py-3 pl-4">Inside the capped hours; the Retainer adds a monthly performance review</td></tr>
                 <tr className="border-t border-border"><th scope="row" className="py-3 pr-4 text-left font-medium text-text">Ticket caps</th><td className="px-4 py-3">No tickets</td><td className="px-4 py-3">3 per month on Launch, 6 on Growth</td><td className="py-3 pl-4">No tickets; capped owner hours instead</td></tr>
                 <tr className="border-t border-border"><th scope="row" className="py-3 pr-4 text-left font-medium text-text">Annual and discount terms</th><td className="px-4 py-3">Free forever</td><td className="px-4 py-3">Annual is two months free, never deeper</td><td className="py-3 pl-4">Never discounted</td></tr>
-                <tr className="border-t border-border"><th scope="row" className="py-3 pr-4 text-left font-medium text-text">Getting started</th><td className="px-4 py-3">Take the open core and the library</td><td className="px-4 py-3">Start from the contact form</td><td className="py-3 pl-4">A free conversation first</td></tr>
+                <tr className="border-t border-border"><th scope="row" className="py-3 pr-4 text-left font-medium text-text">Getting started</th><td className="px-4 py-3">Take the open core and the library</td><td className="px-4 py-3">Checkout on this page, or start from the contact form</td><td className="py-3 pl-4">A free conversation first</td></tr>
               </tbody>
             </table>
           </div>
@@ -279,6 +282,17 @@ export default function TiersPage() {
               <Link href="/cost" className="font-medium text-honey-text underline-offset-4 hover:underline">cost guide</Link>.
             </p>
           </div>
+        </Container>
+      </Section>
+
+      <Section className="bg-deep">
+        <Container className="max-w-4xl">
+          <LetsTalkHeading headingLevel="h2" />
+          <p className="mt-8">
+            <Link href="/contact" className={cn(buttonVariants({ variant: "primary" }), "bg-honey text-honey-foreground shadow-warm hover:bg-honey-hover")}>
+              Start the conversation
+            </Link>
+          </p>
         </Container>
       </Section>
 
