@@ -32,7 +32,7 @@ function episodeImage(slug: string): string {
 
 export const dynamic = "force-static";
 
-export function generateStaticParams() {
+export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
 }
 
@@ -231,6 +231,20 @@ export default async function BlogPostPage({
 
           <div className="mt-12">
             <CrossSell />
+          </div>
+
+          <div className="mt-12">
+            <Link
+              href="/tiers"
+              className="block rounded-lg border border-border-soft p-5 hover:border-honey"
+            >
+              <span className="block font-bold text-text">Prefer it done for you?</span>
+              <span className="mt-2 block text-sm text-text-muted">
+                This library is free, and the self-hosted tier stays free. If you would rather
+                hand the work over, the tiers page shows what each level costs, priced in the
+                open.
+              </span>
+            </Link>
           </div>
 
           <div className="mt-12">

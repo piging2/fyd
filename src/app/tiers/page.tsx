@@ -178,7 +178,8 @@ export default function TiersPage() {
               ]} />
               <p className="mt-6 text-[15px] text-text-muted">
                 Capacity, stated rather than implied: concierge work is delivered in evenings and
-                weekends, because school hours are school hours. Slots are limited. When capacity is
+                weekends, because school hours are school hours. The cap is four retainer clients and
+                one active Build at a time. When capacity is
                 full, a waitlist holds your place with a {formatPrice(priceBookTerm("waitlistDeposit"))} deposit, credited in full against your
                 first package.
               </p>
