@@ -158,7 +158,7 @@ export function HostedPlanCheckout() {
       </div>
       <p className="mt-4 text-[15px] text-text-muted">
         {offer.name}: <span className="font-semibold text-text">{amount}{per}</span>
-        {billing === "annual" ? ", billed once a year" : ", billed monthly"}. Pay by card at Stripe's secure checkout.
+        {billing === "annual" ? ", billed once a year" : ", billed monthly"}.
       </p>
       <p className="mt-4">
         <button

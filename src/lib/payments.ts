@@ -149,6 +149,55 @@ export function paymentsPrivateDir(): string {
   return process.env.FYD_PAYMENTS_PRIVATE_DIR ?? path.join(process.cwd(), "data", "fyd-payments-private");
 }
 
+export function buildRefundForm(paymentIntentId: string, amountCents?: number): URLSearchParams {
+  const form = new URLSearchParams();
+  form.set("payment_intent", paymentIntentId);
+  if (typeof amountCents === "number") form.set("amount", String(amountCents));
+  return form;
+}
+
+/**
+ * Issue a refund against a payment intent (the money-back guarantee's
+ * execution path). Omit amountCents for a full refund.
+ */
+export async function createRefund(
+  paymentIntentId: string,
+  amountCents?: number,
+): Promise<{ id: string; status: string | null }> {
+  const secret = process.env.STRIPE_SECRET_KEY;
+  if (!secret) throw new Error("payments_not_configured");
+  const res = await fetch(`${STRIPE_API}/refunds`, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${secret}`,
+      "Content-Type": "application/x-www-form-urlencoded",
+      "Idempotency-Key": randomUUID(),
+    },
+    body: buildRefundForm(paymentIntentId, amountCents),
+  });
+  const data = (await res.json().catch(() => null)) as { id?: string; status?: string } | null;
+  if (!res.ok || !data?.id) {
+    throw new Error(`stripe_refund_failed:${res.status}`);
+  }
+  return { id: String(data.id), status: typeof data.status === "string" ? data.status : null };
+}
+
+export interface RefundRecord {
+  kind: "refund";
+  chargeId: string;
+  paymentIntent: string | null;
+  amountRefundedCents: number | null;
+  currency: string | null;
+  livemode: boolean;
+  recordedAt: string;
+}
+
+export async function recordRefund(record: RefundRecord): Promise<void> {
+  const dir = paymentsPrivateDir();
+  await mkdir(dir, { recursive: true });
+  await appendFile(path.join(dir, "payments.jsonl"), JSON.stringify(record) + "\n", "utf8");
+}
+
 export async function recordPayment(record: PaymentRecord): Promise<void> {
   const dir = paymentsPrivateDir();
   await mkdir(dir, { recursive: true });

@@ -45,6 +45,8 @@ export const PINGFYD_PRICE_TERMS = {
   overageHourly: 250,
   overageBlock5h: 1250,
   waitlistDeposit: 500,
+  /** Days from purchase in the money-back guarantee (owner word 2026-11-28). */
+  moneyBackGuaranteeDays: 30,
   workspaceSetupFrom: 7000,
 } as const;
 

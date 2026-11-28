@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { recordPayment, verifyWebhookSignature } from "@/lib/payments";
+import { recordPayment, recordRefund, verifyWebhookSignature } from "@/lib/payments";
 
 export const dynamic = "force-dynamic";
 
@@ -39,6 +39,18 @@ export async function POST(req: Request) {
         recordedAt: new Date().toISOString(),
       });
     }
+  }
+  if (event?.type === "charge.refunded") {
+    const c = event.data?.object ?? {};
+    await recordRefund({
+      kind: "refund",
+      chargeId: String(c.id ?? ""),
+      paymentIntent: typeof c.payment_intent === "string" ? c.payment_intent : null,
+      amountRefundedCents: typeof c.amount_refunded === "number" ? c.amount_refunded : null,
+      currency: typeof c.currency === "string" ? c.currency : null,
+      livemode: c.livemode === true,
+      recordedAt: new Date().toISOString(),
+    });
   }
   return NextResponse.json({ received: true });
 }

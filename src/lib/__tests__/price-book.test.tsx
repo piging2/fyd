@@ -44,6 +44,7 @@ describe("price book single source", () => {
       overageBlock5h: 1250,
       waitlistDeposit: 500,
       workspaceSetupFrom: 7000,
+      moneyBackGuaranteeDays: 30,
     });
     expect(priceBookTerm("workspaceSetupFrom")).toBe(7000);
   });

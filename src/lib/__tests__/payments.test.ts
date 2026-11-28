@@ -7,6 +7,8 @@ import {
 import { priceBookOffer, priceBookTerm } from "../price-book";
 import {
   buildCheckoutSessionForm,
+  buildRefundForm,
+  createRefund,
   createCheckoutSession,
   paymentsConfigured,
   verifyWebhookSignature,
@@ -84,6 +86,27 @@ describe("session creation", () => {
     if (OLD === undefined) delete process.env.STRIPE_SECRET_KEY;
     else process.env.STRIPE_SECRET_KEY = OLD;
     jest.restoreAllMocks();
+  });
+
+  it("builds the refund form, full by default and partial by amount", () => {
+    const full = buildRefundForm("pi_123");
+    expect(full.get("payment_intent")).toBe("pi_123");
+    expect(full.get("amount")).toBeNull();
+    const partial = buildRefundForm("pi_123", 1200);
+    expect(partial.get("amount")).toBe("1200");
+  });
+
+  it("creates a refund against the Stripe API", async () => {
+    process.env.STRIPE_SECRET_KEY = "sk_test_example";
+    const fetchMock = jest.fn(async (url: string, init: { body: URLSearchParams }) => {
+      expect(url).toBe("https://api.stripe.com/v1/refunds");
+      expect(init.body.get("payment_intent")).toBe("pi_123");
+      return { ok: true, status: 200, json: async () => ({ id: "re_123", status: "succeeded" }) };
+    });
+    global.fetch = fetchMock as unknown as typeof fetch;
+    const refund = await createRefund("pi_123");
+    expect(refund).toEqual({ id: "re_123", status: "succeeded" });
+    delete process.env.STRIPE_SECRET_KEY;
   });
 
   it("reports unconfigured without a secret key", () => {
