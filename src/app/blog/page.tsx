@@ -8,7 +8,7 @@ import { SocialsHub } from "@/components/socials-hub";
 import { CrossSell } from "@/components/cross-sell";
 import { getFeaturedVideo } from "@/lib/latest-video";
 import { getTenant } from "@/lib/tenant-config";
-import { buildBreadcrumbJsonLd } from "@/lib/structured-data";
+import { buildBreadcrumbJsonLd, buildCollectionPageJsonLd } from "@/lib/structured-data";
 
 const siteUrl =
   getTenant().domain ??
@@ -49,12 +49,25 @@ export default async function BlogPage() {
     { name: "Home", url: siteUrl },
     { name: "Blog", url: siteUrl + "/blog" },
   ]);
+  const collectionJsonLd = buildCollectionPageJsonLd({
+    name: "Blog: Build Notes and Essays From PING",
+    url: siteUrl + "/blog",
+    description: DESCRIPTION,
+    items: posts.map((post) => ({
+      name: post.title,
+      url: `${siteUrl}/blog/${post.slug}`,
+    })),
+  });
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd) }}
       />
       <Section className="bg-deep">
         <Container className="max-w-4xl">
