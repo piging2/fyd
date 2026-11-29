@@ -157,7 +157,7 @@ export function EpisodePlayer({ title, embedUrl, poster, fallbackPoster, duratio
               <img
                 ref={posterImage}
                 src={posterSource}
-                alt=""
+                alt={`${title} video thumbnail`}
                 className="absolute inset-0 h-full w-full object-contain"
                 loading="lazy"
                 decoding="async"
