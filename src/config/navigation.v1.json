@@ -27,6 +27,10 @@
       "href": "/products"
     },
     {
+      "label": "Pricing",
+      "href": "/tiers"
+    },
+    {
       "label": "About",
       "href": "/about"
     },
