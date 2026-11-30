@@ -5,7 +5,7 @@ import { CTASection } from "@/components/cta-section";
 import { SocialsHub } from "@/components/socials-hub";
 import PigiGif from "@/components/pigi-gif";
 import { getTenant } from "@/lib/tenant-config";
-import { buildAboutPageJsonLd } from "@/lib/structured-data";
+import { buildBreadcrumbJsonLd, buildAboutPageJsonLd } from "@/lib/structured-data";
 
 const siteUrl =
   getTenant().domain ??
@@ -60,8 +60,10 @@ export default function AboutPage() {
     url: siteUrl + "/about",
     description: typeof metadata.description === "string" ? metadata.description : undefined,
   });
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "About", url: "https://pingfyd.com/about" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutPageJsonLd) }}

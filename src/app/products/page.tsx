@@ -14,7 +14,7 @@ import {
   type Product,
   type ProductStatus,
 } from "@/lib/products";
-import { buildItemListJsonLd, buildPingFydOffersJsonLd } from "@/lib/structured-data";
+import { buildBreadcrumbJsonLd, buildItemListJsonLd, buildPingFydOffersJsonLd } from "@/lib/structured-data";
 
 const siteUrl =
   getTenant().domain ??
@@ -141,8 +141,10 @@ export default function ProductsPage() {
   );
   const offersJsonLd = buildPingFydOffersJsonLd(siteUrl);
 
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Products", url: "https://pingfyd.com/products" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}

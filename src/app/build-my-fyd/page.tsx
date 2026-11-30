@@ -3,6 +3,7 @@
  * New route only; the other lane's src/app/build/[siteId]/page.tsx is untouched.
  */
 
+import { buildBreadcrumbJsonLd } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import { getTenant } from "@/lib/tenant-config";
 import BuildMyFydClient from "./build-my-fyd-client";
@@ -70,8 +71,10 @@ const HOW_STEPS: { name: string; detail: string }[] = [
 ];
 
 export default function BuildMyFydPage() {
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Build My FYD", url: "https://pingfyd.com/build-my-fyd" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <BuildMyFydClient />
       <section className="mx-auto max-w-2xl px-6 pb-12">
         <h2 className="text-2xl font-bold tracking-tight">How it works</h2>

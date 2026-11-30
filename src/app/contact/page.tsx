@@ -4,7 +4,7 @@ import { LetsTalkHeading } from "@/components/lets-talk-heading";
 import { CTASection } from "@/components/cta-section";
 import { PingWordmark } from "@/components/ping-wordmark";
 import { getTenant } from "@/lib/tenant-config";
-import { buildContactPageJsonLd } from "@/lib/structured-data";
+import { buildBreadcrumbJsonLd, buildContactPageJsonLd } from "@/lib/structured-data";
 import { ContactForm } from "./contact-form";
 
 const siteUrl =
@@ -40,8 +40,10 @@ export default function ContactPage() {
     description: typeof metadata.description === "string" ? metadata.description : undefined,
   });
 
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Contact", url: "https://pingfyd.com/contact" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageJsonLd) }}

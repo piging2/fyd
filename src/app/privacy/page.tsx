@@ -1,3 +1,4 @@
+import { buildBreadcrumbJsonLd } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import { Container, Section } from "@/components/section";
 import { getTenant } from "@/lib/tenant-config";
@@ -32,8 +33,10 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   const tenant = getTenant();
 
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Privacy Policy", url: "https://pingfyd.com/privacy" }]);
   return (
     <Section>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <Container className="max-w-3xl">
         <h1 className="text-3xl font-bold text-text">Privacy Policy</h1>
         <p className="mt-4 text-sm text-text-subtle">Last updated: November 3, 2026</p>

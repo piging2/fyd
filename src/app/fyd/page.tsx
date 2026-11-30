@@ -1,3 +1,4 @@
+import { buildBreadcrumbJsonLd } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import { getTenant } from "@/lib/tenant-config";
 import { FydChapterIndex, FydNav } from "./_components/fyd-nav";
@@ -57,8 +58,10 @@ export const metadata: Metadata = {
  * owner correction. Every capability claim carries its copy class.
  */
 export default function FydProductPage() {
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Discover FYD", url: "https://pingfyd.com/fyd" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <FydNav />
       <div id="top" className="md:[&>div[id]]:scroll-mt-16">
         <FydHero />

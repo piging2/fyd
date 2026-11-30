@@ -1,3 +1,4 @@
+import { buildBreadcrumbJsonLd } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import { getTenant } from "@/lib/tenant-config";
 import Link from "next/link";
@@ -55,8 +56,10 @@ const cards = [
 ];
 
 export default function OpenPage() {
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Open", url: "https://pingfyd.com/open" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <Section className="bg-deep">
         <Container>
           <p className="text-sm font-semibold uppercase tracking-[0.12em]"><span className="text-honey">Building in the open</span></p>

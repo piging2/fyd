@@ -1,3 +1,4 @@
+import { buildBreadcrumbJsonLd } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import { getTenant } from "@/lib/tenant-config";
 import { CTASection } from "@/components/cta-section";
@@ -40,8 +41,10 @@ export default function FaqPage() {
   // of record, 2026-11-24: the page previously emitted one block
   // per section, two in total).
   const pageJsonLd = buildFaqJsonLd([...faqItems, ...BUYING_FAQ_ITEMS]);
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "FAQ", url: "https://pingfyd.com/faq" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(pageJsonLd) }}

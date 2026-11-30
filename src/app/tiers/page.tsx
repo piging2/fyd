@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Check } from "lucide-react";
 import { Container, Section } from "@/components/section";
 import { buttonVariants } from "@/components/ui/button";
-import { buildItemListJsonLd, buildPingFydOffersJsonLd } from "@/lib/structured-data";
+import { buildBreadcrumbJsonLd, buildItemListJsonLd, buildPingFydOffersJsonLd } from "@/lib/structured-data";
 import { formatPrice, priceBookOffer, priceBookTerm } from "@/lib/price-book";
 import { FaqSection } from "@/components/faq-section";
 import { CheckoutButton, HostedPlanCheckout } from "@/components/checkout-cta";
@@ -68,8 +68,10 @@ export default function TiersPage() {
   ]);
   const offersJsonLd = buildPingFydOffersJsonLd(base);
 
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Pricing", url: "https://pingfyd.com/tiers" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(offersJsonLd) }} />
       <Section className="bg-deep">

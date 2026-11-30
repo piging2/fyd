@@ -1,3 +1,4 @@
+import { buildBreadcrumbJsonLd } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import { getTenant } from "@/lib/tenant-config";
 import Link from "next/link";
@@ -35,8 +36,10 @@ export const metadata: Metadata = {
 };
 
 export default function CostsPage() {
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Open", url: "https://pingfyd.com/open" }, { name: "Costs", url: "https://pingfyd.com/open/costs" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <Section className="bg-deep">
         <Container className="max-w-4xl">
           <p className="text-sm font-semibold uppercase tracking-[0.12em]"><span className="text-honey">Open · Costs</span></p>

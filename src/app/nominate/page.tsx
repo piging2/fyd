@@ -1,3 +1,4 @@
+import { buildBreadcrumbJsonLd } from "@/lib/structured-data";
 import type { Metadata } from "next";
 import { Container, Section } from "@/components/section";
 import { getTenant } from "@/lib/tenant-config";
@@ -40,8 +41,10 @@ export const metadata: Metadata = {
 };
 
 export default function NominatePage() {
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([{ name: "Home", url: "https://pingfyd.com" }, { name: "Nominate", url: "https://pingfyd.com/nominate" }]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <Section className="bg-deep">
         <Container className="max-w-4xl">
           <p className="font-mono text-xs font-bold uppercase tracking-widest text-honey">
