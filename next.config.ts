@@ -22,6 +22,30 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      // Brand and mark assets (measured 2026-11-30): these served the
+      // platform default max-age=0 with an ETag revalidation on every
+      // visit, while framework chunks already serve a year immutable.
+      // A seven day freshness window with a one day stale tail removes
+      // repeat-visit revalidation for the logo, poster, and mark set
+      // without the immutable trap on unversioned URLs.
+      {
+        source: "/marks/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=604800, stale-while-revalidate=86400",
+          },
+        ],
+      },
+      {
+        source: "/brand/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=604800, stale-while-revalidate=86400",
+          },
+        ],
+      },
       // The tenant proof surfaces' edge cache policy (W-25) lives in
       // src/middleware.ts: the force-dynamic document response
       // overrides a headers() rule here, so this table cannot hold it.
@@ -45,6 +69,11 @@ const nextConfig: NextConfig = {
     ignoreDuringBuilds: true,
   },
   images: {
+    // Optimizer cache floor (measured 2026-11-30): without it the
+    // optimizer's responses carry max-age=0 and every return visit
+    // revalidates every optimized image. Thirty days matches the
+    // content lifetime of the project and tenant imagery served here.
+    minimumCacheTTL: 2592000,
     // next/image will serve AVIF/WebP automatically for raster images.
     formats: ["image/avif", "image/webp"],
     // SAFETY: All SVGs are committed trusted assets in public/brand/ and public/images/
