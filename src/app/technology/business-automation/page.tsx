@@ -4,19 +4,19 @@ import { TechArticle } from "@/components/tech-article";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Business Automation",
+  title: "Business Automation for Home Service Businesses",
   description: "Practical automation for home service businesses: capture, follow-up, and consistency for missed calls and slow follow-up, without replacing judgment.",
   alternates: { canonical: "/technology/business-automation" },
   openGraph: {
     type: "website",
-    title: "Business Automation · PING",
+    title: "Business Automation for Home Service Businesses · PING",
     description: "Practical automation for home service businesses: capture, follow-up, and consistency for missed calls and slow follow-up, without replacing judgment.",
     url: "/technology/business-automation",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Business Automation · PING",
+    title: "Business Automation for Home Service Businesses · PING",
     description: "Practical automation for home service businesses: capture, follow-up, and consistency for missed calls and slow follow-up, without replacing judgment.",
     images: ["/brand/og-card.webp"],
   },

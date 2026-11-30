@@ -4,19 +4,19 @@ import { TechArticle } from "@/components/tech-article";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "TenantOS",
+  title: "TenantOS: One Codebase, Many Tenants",
   description: "The platform direction this site proves: one codebase, many tenants, configuration over forking. This website is the first tenant and the proof of concept.",
   alternates: { canonical: "/technology/tenantos" },
   openGraph: {
     type: "website",
-    title: "TenantOS · PING",
+    title: "TenantOS: One Codebase, Many Tenants · PING",
     description: "The platform direction this site proves: one codebase, many tenants, configuration over forking. This website is the first tenant and the proof of concept.",
     url: "/technology/tenantos",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TenantOS · PING",
+    title: "TenantOS: One Codebase, Many Tenants · PING",
     description: "The platform direction this site proves: one codebase, many tenants, configuration over forking. This website is the first tenant and the proof of concept.",
     images: ["/brand/og-card.webp"],
   },

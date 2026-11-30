@@ -17,12 +17,12 @@ const siteUrl =
 export const metadata: Metadata = {
   title: "What It Costs to Run This: DIY Cost Physics | PingFyd",
   description:
-    "The cost of running your small business web, social, and AI stack yourself, with a true-cost calculator that prices your own hours. Estimates labeled, unknowns admitted.",
+    "The cost of running your small business web, social, and AI stack yourself, with a true-cost calculator that prices your own hours. Estimates labeled.",
   alternates: { canonical: "/open/costs" },
   openGraph: {
     type: "website",
     title: "What It Costs to Run This: DIY Cost Physics | PingFyd",
-    description: "The cost of running your small business web, social, and AI stack yourself, with a true-cost calculator that prices your own hours. Estimates labeled, unknowns admitted.",
+    description: "The cost of running your small business web, social, and AI stack yourself, with a true-cost calculator that prices your own hours. Estimates labeled.",
     url: siteUrl + "/open/costs",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     images: ["/brand/og-card.webp"],
     title: "What It Costs to Run This: DIY Cost Physics | PingFyd",
-    description: "The cost of running your small business web, social, and AI stack yourself, with a true-cost calculator that prices your own hours. Estimates labeled, unknowns admitted.",
+    description: "The cost of running your small business web, social, and AI stack yourself, with a true-cost calculator that prices your own hours. Estimates labeled.",
   },
 };
 

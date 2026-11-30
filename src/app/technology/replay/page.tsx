@@ -4,19 +4,19 @@ import { TechArticle } from "@/components/tech-article";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Replay",
+  title: "Replay: Deterministic Answers for What Happened",
   description: "Deterministic replay: what happened, why it happened, which version decided, and whether the replay matches, so a system can explain its own decisions.",
   alternates: { canonical: "/technology/replay" },
   openGraph: {
     type: "website",
-    title: "Replay · PING",
+    title: "Replay: Deterministic Answers for What Happened · PING",
     description: "Deterministic replay: what happened, why it happened, which version decided, and whether the replay matches, so a system can explain its own decisions.",
     url: "/technology/replay",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Replay · PING",
+    title: "Replay: Deterministic Answers for What Happened · PING",
     description: "Deterministic replay: what happened, why it happened, which version decided, and whether the replay matches, so a system can explain its own decisions.",
     images: ["/brand/og-card.webp"],
   },

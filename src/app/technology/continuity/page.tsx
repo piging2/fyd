@@ -4,19 +4,19 @@ import { TechArticle } from "@/components/tech-article";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Continuity",
+  title: "Continuity: Why AI Systems Need to Remember",
   description: "Why AI systems need to remember: continuity as the core architectural concept behind PING, where events, evidence, and context survive across sessions.",
   alternates: { canonical: "/technology/continuity" },
   openGraph: {
     type: "website",
-    title: "Continuity · PING",
+    title: "Continuity: Why AI Systems Need to Remember · PING",
     description: "Why AI systems need to remember: continuity as the core architectural concept behind PING, where events, evidence, and context survive across sessions.",
     url: "/technology/continuity",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Continuity · PING",
+    title: "Continuity: Why AI Systems Need to Remember · PING",
     description: "Why AI systems need to remember: continuity as the core architectural concept behind PING, where events, evidence, and context survive across sessions.",
     images: ["/brand/og-card.webp"],
   },

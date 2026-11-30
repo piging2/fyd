@@ -4,19 +4,19 @@ import { TechArticle } from "@/components/tech-article";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Social Objects",
+  title: "Social Objects: The Artifacts Conversations Orbit",
   description: "The shared artifacts that business conversations orbit: posts, pages, and proof that compound over time, treated as infrastructure rather than content.",
   alternates: { canonical: "/technology/social-objects" },
   openGraph: {
     type: "website",
-    title: "Social Objects · PING",
+    title: "Social Objects: The Artifacts Conversations Orbit · PING",
     description: "The shared artifacts that business conversations orbit: posts, pages, and proof that compound over time, treated as infrastructure rather than content.",
     url: "/technology/social-objects",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Social Objects · PING",
+    title: "Social Objects: The Artifacts Conversations Orbit · PING",
     description: "The shared artifacts that business conversations orbit: posts, pages, and proof that compound over time, treated as infrastructure rather than content.",
     images: ["/brand/og-card.webp"],
   },

@@ -4,19 +4,19 @@ import { TechArticle } from "@/components/tech-article";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Events",
+  title: "Events: The Canonical, Replayable Record",
   description: "The event plane: how things that happen become canonical, queryable, and replayable records, and why projections never get to silently become the source.",
   alternates: { canonical: "/technology/events" },
   openGraph: {
     type: "website",
-    title: "Events · PING",
+    title: "Events: The Canonical, Replayable Record · PING",
     description: "The event plane: how things that happen become canonical, queryable, and replayable records, and why projections never get to silently become the source.",
     url: "/technology/events",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Events · PING",
+    title: "Events: The Canonical, Replayable Record · PING",
     description: "The event plane: how things that happen become canonical, queryable, and replayable records, and why projections never get to silently become the source.",
     images: ["/brand/og-card.webp"],
   },

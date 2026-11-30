@@ -4,19 +4,19 @@ import { TechArticle } from "@/components/tech-article";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Agents",
+  title: "Agents: Capability Boundaries for AI That Acts",
   description: "Agent infrastructure with explicit capability boundaries: what an agent may touch, what it may change, where it must stop and ask, and how actions are recorded.",
   alternates: { canonical: "/technology/agents" },
   openGraph: {
     type: "website",
-    title: "Agents · PING",
+    title: "Agents: Capability Boundaries for AI That Acts · PING",
     description: "Agent infrastructure with explicit capability boundaries: what an agent may touch, what it may change, where it must stop and ask, and how actions are recorded.",
     url: "/technology/agents",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agents · PING",
+    title: "Agents: Capability Boundaries for AI That Acts · PING",
     description: "Agent infrastructure with explicit capability boundaries: what an agent may touch, what it may change, where it must stop and ask, and how actions are recorded.",
     images: ["/brand/og-card.webp"],
   },

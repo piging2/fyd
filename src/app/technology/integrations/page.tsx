@@ -4,19 +4,19 @@ import { TechArticle } from "@/components/tech-article";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Integrations",
+  title: "Integrations: AI Without Credential Sprawl",
   description: "AI integrations without credential sprawl: one identity per human, capabilities for agents instead of secret piles, and fewer things that can leak.",
   alternates: { canonical: "/technology/integrations" },
   openGraph: {
     type: "website",
-    title: "Integrations · PING",
+    title: "Integrations: AI Without Credential Sprawl · PING",
     description: "AI integrations without credential sprawl: one identity per human, capabilities for agents instead of secret piles, and fewer things that can leak.",
     url: "/technology/integrations",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Integrations · PING",
+    title: "Integrations: AI Without Credential Sprawl · PING",
     description: "AI integrations without credential sprawl: one identity per human, capabilities for agents instead of secret piles, and fewer things that can leak.",
     images: ["/brand/og-card.webp"],
   },
