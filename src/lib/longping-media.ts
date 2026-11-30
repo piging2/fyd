@@ -32,7 +32,7 @@ export const featuredFilm: FeaturedVideo = {
   watchUrl: "https://www.youtube.com/watch?v=s3Os1RNAmeo",
   duration: "3h 43m",
   uploadDate: "2026-10-21",
-  thumbnail: ytThumb("s3Os1RNAmeo", "sddefault"),
+  thumbnail: ytThumb("s3Os1RNAmeo", "hqdefault"),
   thumbnailFallback: ytThumb("s3Os1RNAmeo", "hqdefault"),
   blurb:
     "Episode 3 of The Long Ping, in full: three hours and forty-three minutes on how power grids fail, why they fail the way they do, and what the failures teach about every other system we depend on.",
@@ -46,7 +46,7 @@ export const episodeVideos: FeaturedVideo[] = [
     watchUrl: "https://www.youtube.com/watch?v=7ljMOGuKKv8",
     duration: "3h 27m",
   uploadDate: "2026-10-27",
-    thumbnail: ytThumb("7ljMOGuKKv8", "sddefault"),
+    thumbnail: ytThumb("7ljMOGuKKv8", "hqdefault"),
     thumbnailCard: ytThumb("7ljMOGuKKv8", "hqdefault"),
     thumbnailFallback: ytThumb("7ljMOGuKKv8", "hqdefault"),
     blurb:
@@ -59,7 +59,7 @@ export const episodeVideos: FeaturedVideo[] = [
     watchUrl: "https://www.youtube.com/watch?v=ekJnwDb7ssw",
     duration: "5h 18m",
     uploadDate: "2026-10-14",
-    thumbnail: ytThumb("ekJnwDb7ssw", "sddefault"),
+    thumbnail: ytThumb("ekJnwDb7ssw", "hqdefault"),
     thumbnailCard: ytThumb("ekJnwDb7ssw", "hqdefault"),
     thumbnailFallback: ytThumb("ekJnwDb7ssw", "hqdefault"),
     blurb:
