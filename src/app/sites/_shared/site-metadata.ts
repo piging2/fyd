@@ -169,7 +169,7 @@ export async function generateSiteMetadata(siteId: string): Promise<Metadata> {
         : {}),
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: name,
       description,
       ...(mark ? { images: [mark.src] } : {}),
