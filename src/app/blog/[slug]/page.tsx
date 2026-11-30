@@ -127,10 +127,11 @@ export default async function BlogPostPage({
       : null;
 
   const allPosts = getAllPosts().filter((p) => p.slug !== slug);
-  const related = [
-    ...allPosts.filter((p) => p.tags.some((t) => post.tags.includes(t))),
-    ...allPosts.filter((p) => !p.tags.some((t) => post.tags.includes(t))),
-  ].slice(0, 2);
+  const sharedTagCount = (p: (typeof allPosts)[number]) =>
+    p.tags.filter((t) => post.tags.includes(t)).length;
+  const related = allPosts
+    .sort((a, b) => sharedTagCount(b) - sharedTagCount(a))
+    .slice(0, 2);
 
   return (
     <>
