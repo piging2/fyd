@@ -646,7 +646,7 @@ a {
    never create scrollbars or shift layout. */
 .hero-gradient-field {
   position: absolute;
-  inset: -25%;
+  inset: 0;
   z-index: 0;
   pointer-events: none;
   opacity: 0.55;
@@ -655,15 +655,10 @@ a {
     radial-gradient(38% 50% at 78% 18%, rgba(172, 107, 83, 0.45), transparent 70%),
     radial-gradient(55% 62% at 58% 88%, rgba(201, 162, 39, 0.38), transparent 70%);
 }
-@media (prefers-reduced-motion: no-preference) {
-  .hero-gradient-field {
-    animation: gradientDrift 36s ease-in-out infinite alternate;
-  }
-  @keyframes gradientDrift {
-    from { transform: translate3d(-2%, -1%, 0) scale(1.02); }
-    to { transform: translate3d(2.5%, 2%, 0) scale(1.1); }
-  }
-}
+/* Hero paint-weight lever (2026-11-30): the gradient field is static and
+   section-sized. The drift animation and the -25% overscan are removed so
+   a theme flip no longer repaints a 150% animated gradient layer; the
+   field's gradients, tones, and opacity are unchanged. */
 
 /* Wave 57 hero signal field (B-06, the Raycast transfer): where the Wave 09
    gradient field is amorphous glow, this layer is structure: three diagonal
