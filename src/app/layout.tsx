@@ -80,7 +80,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   // Spotify episode link, the Rumble video link, and the RSS feed are
   // linked on the site but are not profiles, so they are excluded. The
   // logo is the real brand asset served at /brand/logo.png.
-  const profilePlatforms = ["YouTube", "Substack", "Facebook", "Instagram", "Threads", "X"];
+  const profilePlatforms = ["YouTube", "X", "Instagram", "Threads", "Facebook Page", "LinkedIn", "TikTok", "Substack"];
   const sameAs = socialDestinations
     .filter((d) => profilePlatforms.includes(d.platform))
     .map((d) => d.href);
