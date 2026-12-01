@@ -6,6 +6,8 @@ import "./globals.css";
 import { getTenant } from "@/lib/tenant-config";
 import { seo } from "@/config/seo";
 import { buildOrganizationJsonLd, buildWebSiteJsonLd } from "@/lib/structured-data";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { socialDestinations } from "@/lib/longping-media";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -189,6 +191,8 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
             {!chromeless && <SiteHeader />}
             <main id="main-content" tabIndex={-1} className="flex-1">{children}</main>
             {!chromeless && <SiteFooter />}
+            <Analytics />
+            <SpeedInsights />
             </LenisProvider>
           </MotionProvider>
           </EffectsProvider>
