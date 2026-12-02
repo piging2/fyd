@@ -11,7 +11,7 @@ const siteUrl =
     ? "https://" + process.env.VERCEL_URL
     : "https://pingfyd.com");
 
-const TITLE = "Practical technology and operations assessment";
+const TITLE = "Assessment: Find What Wastes Time and Money";
 const DESCRIPTION =
   "A practical technology and operations assessment from PING: find what wastes time or money, fix what does not need AI, and automate only what genuinely helps.";
 

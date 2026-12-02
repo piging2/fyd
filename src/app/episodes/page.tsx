@@ -18,19 +18,19 @@ const DESCRIPTION =
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Episodes",
+  title: "The Long Ping: All Episodes",
   description: DESCRIPTION,
   alternates: { canonical: "/episodes" },
   openGraph: {
     type: "website",
-    title: "Episodes · PING",
+    title: "The Long Ping: All Episodes · PING",
     description: DESCRIPTION,
     url: "/episodes",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Episodes · PING",
+    title: "The Long Ping: All Episodes · PING",
     description: DESCRIPTION,
     images: ["/brand/og-card.webp"],
   },

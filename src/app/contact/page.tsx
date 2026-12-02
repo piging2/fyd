@@ -14,12 +14,12 @@ const siteUrl =
     : "https://pingfyd.com");
 
 export const metadata: Metadata = {
-  title: "Contact",
+  title: "Contact PingFyd About Your Business",
   description: "Contact PingFyd about AI concierge and business automation for your business: ask about FYD, book a working session, or nominate a business for a feature.",
   alternates: { canonical: "/contact" },
   openGraph: {
     type: "website",
-    title: "Contact · PING",
+    title: "Contact PingFyd About Your Business · PING",
     description: "Contact PingFyd about AI concierge and business automation for your business: ask about FYD, book a working session, or nominate a business for a feature.",
     url: siteUrl + "/contact",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     images: ["/brand/og-card.webp"],
-    title: "Contact · PING",
+    title: "Contact PingFyd About Your Business · PING",
     description: "Contact PingFyd about AI concierge and business automation for your business: ask about FYD, book a working session, or nominate a business for a feature.",
   },
 };

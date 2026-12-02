@@ -21,12 +21,12 @@ const siteUrl =
     : "https://pingfyd.com");
 
 export const metadata: Metadata = {
-  title: "Newsletter",
+  title: "Newsletter: Follow the PING Build",
   description: "Notes on continuity, agents, business systems, and building PING in public. One email when there is something worth saying. No spam, no fluff. In your inbox.",
   alternates: { canonical: "/newsletter" },
   openGraph: {
     type: "website",
-    title: "Newsletter · PING",
+    title: "Newsletter: Follow the PING Build · PING",
     description: "Notes on continuity, agents, business systems, and building PING in public. One email when there is something worth saying. No spam, no fluff. In your inbox.",
     url: siteUrl + "/newsletter",
     images: [{ url: "/brand/og-card.webp", width: 1200, height: 630, alt: "PingFyd" }],
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     images: ["/brand/og-card.webp"],
-    title: "Newsletter · PING",
+    title: "Newsletter: Follow the PING Build · PING",
     description: "Notes on continuity, agents, business systems, and building PING in public. One email when there is something worth saying. No spam, no fluff. In your inbox.",
   },
 };

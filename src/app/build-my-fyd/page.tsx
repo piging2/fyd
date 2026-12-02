@@ -17,7 +17,7 @@ const siteUrl =
     ? "https://" + process.env.VERCEL_URL
     : "https://pingfyd.com");
 
-const TITLE = "Build My FYD";
+const TITLE = "Build My FYD From Your Existing Website";
 const DESCRIPTION =
   "Give us your website. FYD discovers it, reads the real pages, understands the business, checks the facts against evidence, and generates your presence.";
 
