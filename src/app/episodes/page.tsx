@@ -136,14 +136,13 @@ export default function EpisodesPage() {
         <Container className="max-w-4xl">
           <SectionHeading
             eyebrow="Production note"
-            title="Episode 5, in production"
+            title="Episode 4, in production"
           />
           <p className="measure mt-6 text-text-muted">
-            The governing assembly, EP5-GOVERNING-ASSEMBLY-MASTER-20261121.MP4,
-            stands in finished form at 22.767 minutes at F:\PIGLIB\FINISHED\,
-            on destination evidence. Episode 5 is not released: this note
-            records the governing assembly&apos;s destination standing, and
-            nothing in it is a release announcement or a finished-film claim.
+            Episode 4 is in production now. It will be posted here in full
+            when it is finished, and until it posts, the episodes above are
+            the Long Ping a viewer can watch. Nothing in this note is a
+            release announcement.
           </p>
         </Container>
       </Section>
