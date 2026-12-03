@@ -22,7 +22,7 @@ Dyn's engineers mitigated the first wave and restored service by about 9:20 AM E
 
 ## The army was appliances
 
-The traffic was coming, in significant part, from a botnet built on malware called Mirai, a conclusion Dyn reached with analysis help from Flashpoint and Akamai. Mirai did not infect computers in the way people pictured in 2016, with a user clicking the wrong attachment. Mirai infected things: security cameras, DVRs, home routers, baby monitors. The internet of things, conscripted.
+The traffic was coming, in significant part, from [a botnet built on malware called Mirai](/blog/the-thermostat-that-joined-a-botnet), a conclusion Dyn reached with analysis help from Flashpoint and Akamai. Mirai did not infect computers in the way people pictured in 2016, with a user clicking the wrong attachment. Mirai infected things: security cameras, DVRs, home routers, baby monitors. The internet of things, conscripted.
 
 And here is the detail that should be printed on a plaque somewhere. Mirai did not break into these devices. There was no exotic vulnerability, no zero day, no cinematic hacking montage. Mirai scanned the internet for devices with telnet open, and when it found one, it simply tried to log in, working through a built-in list of 62 factory default username and password combinations. Admin and admin. Root and the password printed in the manual of a camera made by a company that assumed, reasonably enough by the standards of the time, that nobody would ever point the thing at the open internet and leave the keys in it.
 

@@ -25,9 +25,9 @@ Continuity is not a longer context window. It is not a vector database of past c
 
 In PING, continuity is a stack:
 
-- **Events as source truth.** Things that happen are recorded with identity, timestamp, and provenance. The event log is the system's memory of what occurred, and it is append-only in spirit: history is not rewritten.
+- **[Events as source truth](/technology/events).** Things that happen are recorded with identity, timestamp, and provenance. The event log is the system's memory of what occurred, and it is append-only in spirit: history is not rewritten.
 - **Knowledge that accumulates.** Events distill into canonical knowledge. New evidence updates beliefs; contradictions are preserved rather than averaged away. The system can tell you not just what it believes, but what it used to believe and what changed its mind.
-- **Evidence attached to claims.** Every derived claim links to its source. "Where did this come from?" always has an answer.
+- **[Evidence attached to claims](/technology/evidence).** Every derived claim links to its source. "Where did this come from?" always has an answer.
 - **Replay.** Given the same causal history, the system reaches the same canonical state. Replay is how continuity is verified rather than asserted.
 
 ## Memory vs. continuity

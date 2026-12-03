@@ -22,6 +22,6 @@ The second moral is about the emails. Every large failure has a moment where som
 
 A spacecraft obediently flew the wrong numbers into a planet because nobody verified what the numbers meant, and nobody with a worry used the loud channel. The technology worked flawlessly. It was the agreements that failed, which is to say, the most human part of the system was the part that was never tested.
 
-Somewhere in my studio's rulebook there is a line that [evidence outranks reports](/technology/evidence), and a second line that UNKNOWN stays UNKNOWN instead of being rounded off to fine. Both of them are just the Mars Climate Orbiter, translated into a house style. A number whose meaning is unverified is not a measurement. It is a hope with decimals.
+Somewhere in my studio's rulebook there is a line that [evidence outranks reports](/technology/evidence), and a second line that [UNKNOWN stays UNKNOWN](/blog/the-scheduler-said-it-ran) instead of being rounded off to fine. Both of them are just the Mars Climate Orbiter, translated into a house style. A number whose meaning is unverified is not a measurement. It is a hope with decimals.
 
 Sources, for the record: NASA's Mars Climate Orbiter Mishap Investigation Board report (1999) documents the pound-force versus newton-second mismatch, the factor of 4.45, the trajectory estimates, and the finding that concerns during cruise were not elevated through the formal problem process. The mission cost figure of about $125 million is from NASA's reporting at the time.

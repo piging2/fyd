@@ -8,7 +8,7 @@ status: "published"
 
 In late November 2020, a security analyst at FireEye noticed something small. An employee's account had registered a second phone to receive the codes used for two-factor authentication. This happens all the time when people buy new phones. The analyst did the unglamorous, perfect thing: she called the employee and asked. The employee had not registered a second phone.
 
-Hold that phone call in your mind, because it is the moment the largest software supply chain compromise ever found began to come apart. Not a satellite. Not a billion-dollar sensor grid. A person looked at a small anomaly, refused to file it under Probably Fine, and made a call.
+Hold that phone call in your mind, because it is the moment [the largest software supply chain compromise ever found](/blog/the-update-that-was-the-attack) began to come apart. Not a satellite. Not a billion-dollar sensor grid. A person looked at a small anomaly, refused to file it under Probably Fine, and made a call.
 
 FireEye is the company other companies call when they have been breached. Its whole business is walking into burning buildings with a clipboard. And now FireEye was the building. The investigation that started with that phone call found an intruder inside FireEye's own network, and the intruder had stolen the firm's red team tools: the curated burglary kit FireEye uses, with permission, to break into clients and show them how. On December 8, FireEye's CEO Kevin Mandia published a post with a sentence no security executive ever wants to type, announcing that a highly sophisticated state-sponsored adversary had taken the tools.
 

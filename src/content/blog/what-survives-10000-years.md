@@ -28,4 +28,4 @@ The complete Episode 1 transcript is published in five parts on [PING](https://t
 
 ## The short version
 
-A system that cannot remember cannot be trusted with anything that matters. That argument starts here, in this episode, and the rest of the series, and the rest of PING, is what happens when you refuse to let it go. Episode 2, [The Water Wheel Problem](/blog/the-water-wheel-problem), and Episode 3, [The Grid Problem](/blog/the-grid-problem), are already out in full.
+[A system that cannot remember cannot be trusted with anything that matters](/blog/why-continuity-matters-for-ai-agents). That argument starts here, in this episode, and the rest of the series, and the rest of PING, is what happens when you refuse to let it go. Episode 2, [The Water Wheel Problem](/blog/the-water-wheel-problem), and Episode 3, [The Grid Problem](/blog/the-grid-problem), are already out in full.

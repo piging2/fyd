@@ -6,7 +6,7 @@ tags: ["tenantos", "architecture", "case-study"]
 status: "published"
 ---
 
-This site used to sell carpentry. Now it documents an intelligence system. The transformation between those two things is the most important thing this site demonstrates, because the transformation itself is the product thesis: a website rebuilt as the first tenant of a platform model called TenantOS.
+This site used to sell carpentry. Now it documents an intelligence system. The transformation between those two things is the most important thing this site demonstrates, because the transformation itself is the product thesis: a website rebuilt as the first tenant of a platform model called [TenantOS](/technology/tenantos).
 
 ## What TenantOS claims
 
