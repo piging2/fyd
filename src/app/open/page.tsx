@@ -48,6 +48,12 @@ const cards = [
     cta: "Run your numbers",
   },
   {
+    href: "/open/build-log",
+    title: "Build log",
+    body: "Every production deployment of this site, generated from the deployment record itself: what shipped, when, and at which version. Nothing kept by hand, so it cannot drift from the record.",
+    cta: "Read the build log",
+  },
+  {
     href: "/tiers",
     title: "The three tiers",
     body: "Self-Hosted at $0, Hosted DIY from $29 a month, and Concierge priced off the owner's hours with the caps printed. The pricing logic is published with the prices.",
