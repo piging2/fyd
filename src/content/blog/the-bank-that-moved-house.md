@@ -54,7 +54,7 @@ The fuller reckoning came from the law firm Slaughter and May, whose review of t
 
 There is a whole management philosophy in the gap between those two numbers. Two thousand defects is a fact about a software platform. Eight hundred is a fact about an organisation: about what happens to bad news as it travels upward through a programme that has a celebratory date attached to it. Defects do not shrink on their own. They get summarised. And a summary, passed up enough layers, can launder a platform that is not ready into a platform that is merely imperfect, which is the kind of platform executives feel able to launch.
 
-None of this required sabotage or villainy. It required only the ordinary machinery of a big programme under schedule pressure, plus a cutover design that converted every ordinary error into a total one. A phased migration with a testing gap is a local embarrassment. A big bang with a testing gap is a national news story, a parliamentary inquiry, and a case study that engineering students will be reading for decades. The design chose the blast radius long before the code chose the bugs.
+None of this required sabotage or villainy. It required only the ordinary machinery of a big programme under schedule pressure, plus a cutover design that converted every ordinary error into a total one. A phased migration with a testing gap is a local embarrassment. [A big bang with a testing gap](/blog/the-website-that-launched-to-everyone-at-once) is a national news story, a parliamentary inquiry, and a case study that engineering students will be reading for decades. The design chose the blast radius long before the code chose the bugs.
 
 ## The bill
 

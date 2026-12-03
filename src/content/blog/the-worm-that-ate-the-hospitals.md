@@ -82,7 +82,7 @@ A flood of connections arrived. Then something unexpected happened: WannaCry sto
 
 The logic appears to have been a sandbox check. Malware analysts often run suspicious programs in controlled environments that simulate the internet and answer requests indiscriminately. If a program asks for a nonsense domain and gets an answer, it may conclude that it is inside an analyst's sandbox and shut down to avoid revealing itself. WannaCry's creator had built a test for a fake internet. Hutchins accidentally made the real internet give the answer.
 
-So the sequence deserves to be stated without decoration. A stolen state exploit was published for free. A worm used it to spread through hospitals, railways, factories, and delivery networks across 150 countries. The outbreak was halted because one researcher spent $10.69 on a domain name he did not know was a kill switch.
+So the sequence deserves to be stated without decoration. A stolen state exploit was published for free. [A worm used it to spread through hospitals](/blog/the-graduate-student-who-counted-the-internet), railways, factories, and delivery networks across 150 countries. The outbreak was halted because one researcher spent $10.69 on a domain name he did not know was a kill switch.
 
 In September 2018 terms, that domain purchase would not buy a modest office lunch. On May 12, 2017, it bought the world a weekend.
 

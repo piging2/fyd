@@ -8,11 +8,11 @@ status: "published"
 
 This is a postmortem about the most embarrassing outage in our studio's history, and I am publishing it because the embarrassing ones are the ones worth publishing. The polished disasters teach you about rare physics. The stupid ones teach you about your checklist, and your checklist is where you actually live.
 
-The setup: our factory runs on more than one machine. The main host does the heavy lifting. A second machine, call it the understudy, carries social workloads, verification, storage, and overflow. One evening the understudy went silent. Not degraded. Silent. No SSH, no services, no heartbeat, nothing. It stayed silent for roughly twenty-three hours.
+The setup: our factory runs on more than one machine. The main host does the heavy lifting. A second machine, call it the understudy, carries social workloads, verification, storage, and overflow. One evening the understudy went silent. Not degraded. Silent. No SSH, no services, no heartbeat, nothing. [It stayed silent for roughly twenty-three hours](/blog/the-blackout-was-a-software-bug).
 
 We did what incident responders do. We checked the network path. We checked the tailnet. We considered hardware death, disk death, power events, an ISP problem, a crashed operating system, a wedged update. The machine's silence was total, which in diagnostics is the worst kind of signal, because total silence is consistent with almost everything. A machine that answers badly [gives you evidence](/technology/evidence). A machine that does not answer gives you imagination, and imagination in an outage is just anxiety with a search engine.
 
-For most of a day, production rerouted around the hole. That part worked, and it is worth saying: the fallback law did its job, work moved to the surviving hosts, and the film did not stop. If the story ended there it would be a mild resilience win with an unexplained gap.
+For most of a day, production rerouted around the hole. That part worked, and it is worth saying: [the fallback law did its job](/technology/continuity), work moved to the surviving hosts, and the film did not stop. If the story ended there it would be a mild resilience win with an unexplained gap.
 
 Then the owner physically reached the machine. It was on. It was healthy. It was fine in every particular except one: at some point a human being, tidying up or traveling or poking at settings, had put it in airplane mode. The radios were off because the machine had been politely instructed to turn its radios off, and it had obeyed, the way machines do, completely and without follow-up questions.
 

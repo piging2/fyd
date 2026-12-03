@@ -6,7 +6,7 @@ tags: ["essays", "distributed-systems", "deployment"]
 status: "published"
 ---
 
-On the morning of August 1, 2012, one of the largest trading firms in America woke up, installed some new software, and lost about $440 million in roughly forty-five minutes. By lunch, a company that had taken years to build was effectively finished. There was no hacker. There was no market crash. There was a deployment that reached seven servers out of eight.
+On the morning of August 1, 2012, one of the largest trading firms in America woke up, installed some new software, and lost about $440 million in roughly forty-five minutes. By lunch, a company that had taken years to build was effectively finished. There was no hacker. There was no market crash. There was [a deployment that reached seven servers out of eight](/blog/the-update-that-grounded-the-planet).
 
 Knight Capital's engineers were rolling out code that connected their systems to a new retail liquidity program at the stock exchange. The rollout was manual. A technician copied the new software to seven of the eight servers in the cluster. The eighth server kept the old build. Buried in that old build was a piece of dormant code, a test feature called Power Peg that had been abandoned years earlier. It had not been deleted. It had been repurposed: the flag that once activated the test now activated the new feature, on the seven updated servers. On the eighth server, the same flag reached into the dark and woke the old code up.
 

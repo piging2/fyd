@@ -28,7 +28,7 @@ The script travels as opaque bytes. No shell interprets it in transit. The recei
 
 The general principle: **every boundary crossing should move data as opaquely as possible and interpret it as late as possible.** Each layer that reinterprets a command is a liability. Boring pipes beat clever quoting.
 
-This pattern also composes with verification. Because the script is a discrete artifact (a file with bytes), it can be logged, reviewed, and [replayed exactly](/technology/replay). An agent's action becomes an auditable record rather than a transient shell invocation. That feeds directly into continuity: what the agent did is preserved, not just what it said it did.
+This pattern also composes with verification. Because the script is a discrete artifact (a file with bytes), it can be logged, reviewed, and [replayed exactly](/technology/replay). An agent's action becomes an auditable record rather than a transient shell invocation. That [feeds directly into continuity](/technology/continuity): what the agent did is preserved, not just what it said it did.
 
 ## Capabilities, not credentials
 

@@ -8,7 +8,7 @@ status: "published"
 
 ## The command
 
-At 9:37 on a Tuesday morning, Pacific time, an engineer at Amazon did the most dangerous thing in all of operations: something routine.
+At 9:37 on a Tuesday morning, Pacific time, an engineer at Amazon did the most dangerous thing in all of operations: [something routine](/blog/the-day-facebook-deleted-itself).
 
 The S3 billing system was running slowly. Not down, not alarming, just slow, the kind of slow that gets a ticket and a shrug. The engineer was authorized. The procedure came from an established playbook, the written, reviewed, this-is-how-we-do-it document. The command was a normal one, run to remove a small number of servers from one of the subsystems the billing process used, the cloud equivalent of taking a few chairs out of a room so you can work on the floor. Capacity removal was not an exotic act at Amazon. It was a core operational process, something the S3 team had relied on since the service launched, because systems designed to survive failure need operators who can pull pieces out and put pieces back without ceremony.
 
