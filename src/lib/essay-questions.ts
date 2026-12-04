@@ -1,7 +1,7 @@
 import type { FaqItem } from "@/types/faq";
 
 /**
- * Per essay questions (Wave 31 pilot, Wave 32 batch 2, Wave 33 batch 3, Wave 34 batch 4, Wave 35 batch 5, Wave 36 batch 6, Wave 37 final batch, Wave 38 same wave addition, Wave 39 same wave addition, Wave 40 same wave addition, Wave 43 same wave addition, Wave 44 same wave addition, Wave 45 same wave addition, regrade defect 7).
+ * Per essay questions (Wave 31 pilot, Wave 32 batch 2, Wave 33 batch 3, Wave 34 batch 4, Wave 35 batch 5, Wave 36 batch 6, Wave 37 final batch, Wave 38 same wave addition, Wave 39 same wave addition, Wave 40 same wave addition, Wave 43 same wave addition, Wave 44 same wave addition, Wave 45 same wave addition, Wave 46 same wave addition, regrade defect 7).
  *
  * Each entry answers questions a reader would ask after that essay,
  * written only from the essay's own body text. The claim to essay
@@ -13,6 +13,29 @@ import type { FaqItem } from "@/types/faq";
  * no FAQPage schema, exactly as posts rendered before this wave.
  */
 export const ESSAY_QUESTIONS: Record<string, FaqItem[]> = {
+  "a-commit-is-evidence": [
+    {
+      id: "evidence-q1",
+      category: "essay-questions",
+      question: "What does the article mean by a commit is evidence and a claim is not?",
+      answer:
+        "Every factual claim in the project is checked against the repository itself, and each claim names its evidence in the same paragraph: a file in the tree, a tag, a commit count, or an issue number. Where the record and the author's memory disagreed, the article prints the record.",
+    },
+    {
+      id: "evidence-q2",
+      category: "essay-questions",
+      question: "How does crx-runtime settle a disagreement between two copies of the state?",
+      answer:
+        "History is the record: an append-only sequence of events that is never altered after the fact, and current state is a projection computed from that history by replay. Replay both histories, hash the results, and compare; the copy whose state reproduces from its own history is the one with evidence behind it.",
+    },
+    {
+      id: "evidence-q3",
+      category: "essay-questions",
+      question: "What does the article say is not built yet?",
+      answer:
+        "There is no LICENSE file in the repository (the choice is tracked in issue #4), the commit service has no witness module yet although Axiom 8 specifies one (issue #6 states the same gap), and there is no live demo or hosted copy. The only route in is a local clone.",
+    },
+  ],
   "the-retry-that-charged-twice": [
     {
       id: "retry-q1",
