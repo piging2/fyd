@@ -16,7 +16,7 @@ const siteUrl =
 
 const TITLE = "Build Log: Every Production Deploy, On the Record";
 const DESCRIPTION =
-  "The production build log for pingfyd.com, generated from the deployment record itself: every gated deploy that shipped, dated, newest first, nothing kept by hand.";
+  "The production build log for pingfyd.com, generated from the deployment record itself: every gated deploy that shipped, dated, newest first, nothing by hand.";
 
 export const metadata: Metadata = {
   title: TITLE,

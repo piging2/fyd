@@ -9,6 +9,7 @@ export interface BuildLogEntry {
 }
 
 export const buildLog: BuildLogEntry[] = [
+  { date: "2026-12-03", sha: "3052656186", title: "Open: build log page generated from the deployment record (sitemap fyd.sitemap@5)" },
   { date: "2026-12-03", sha: "b58f270340", title: "Blog: 19 MEDIUM in-article links from the 2026-12-02 linking audit + IndexNow key file for Bing submission" },
   { date: "2026-12-03", sha: "e47032a999", title: "Blog: 18 HIGH in-article links from the 2026-12-02 linking audit" },
   { date: "2026-12-02", sha: "adc62fafbe", title: "Episodes page: production note corrected to Episode 4 (owner branding order 2026-12-02)" },
@@ -31,5 +32,4 @@ export const buildLog: BuildLogEntry[] = [
   { date: "2026-11-26", sha: "ee9753507b", title: "Socials governed set + SocialsHub on home and About + WorkOrder id removal" },
   { date: "2026-11-26", sha: "749e50b2dd", title: "Hash removal: concise human representations in visitor copy" },
   { date: "2026-11-24", sha: "b19d76b27b", title: "Add the AI Workspace tier and the price-book structured data" },
-  { date: "2026-11-24", sha: "e7e26389ff", title: "Scope the MC queue read to the caller's tenants" },
 ];
