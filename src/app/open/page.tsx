@@ -56,7 +56,7 @@ const cards = [
   {
     href: "/open/open-source",
     title: "Open source",
-    body: "crx-runtime, the deterministic replay kernel behind the evidence systems, is public on GitHub with its constitution, object model, and proofs. Early-stage and single-author, stated plainly.",
+    body: "pingfyd-runtime, the deterministic replay kernel behind the evidence systems, is public on GitHub with its constitution, object model, and proofs. Early-stage and single-author, stated plainly.",
     cta: "Read the kernel",
   },
   {

@@ -24,7 +24,7 @@ export const ESSAY_QUESTIONS: Record<string, FaqItem[]> = {
     {
       id: "evidence-q2",
       category: "essay-questions",
-      question: "How does crx-runtime settle a disagreement between two copies of the state?",
+      question: "How does pingfyd-runtime settle a disagreement between two copies of the state?",
       answer:
         "History is the record: an append-only sequence of events that is never altered after the fact, and current state is a projection computed from that history by replay. Replay both histories, hash the results, and compare; the copy whose state reproduces from its own history is the one with evidence behind it.",
     },

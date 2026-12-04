@@ -1,26 +1,26 @@
 ---
-title: "A commit is evidence; a claim is not: seven months of building crx-runtime"
+title: "A commit is evidence; a claim is not: seven months of building pingfyd-runtime"
 date: "2026-12-04"
 excerpt: "A solo, early-stage replay kernel whose constitution is frozen and whose state is derived by replay: every claim checked against the repository record."
-tags: ["open-source", "crx-runtime", "deterministic-replay"]
+tags: ["open-source", "pingfyd-runtime", "deterministic-replay"]
 status: "published"
 ---
 
-Disclosure, before anything else: I am the sole author of crx-runtime. The project is early stage, and AI assistance was used throughout the work, including the drafting of this article. I checked every factual claim below against the repository itself before filing this draft. Where the record and my memory disagreed, I printed the record.
+Disclosure, before anything else: I am the sole author of pingfyd-runtime. The project is early stage, and AI assistance was used throughout the work, including the drafting of this article. I checked every factual claim below against the repository itself before filing this draft. Where the record and my memory disagreed, I printed the record.
 
 A commit is evidence; a claim is not.
 
-That sentence is the working rule of the project, and this article follows it. The repository is public at https://github.com/ngesk2/crx-runtime. Every claim below names its evidence in the same paragraph: a file in the tree, a tag, a commit count, an issue number. Where the record is silent, the article says so and moves on.
+That sentence is the working rule of the project, and this article follows it. The repository is public at https://github.com/ngesk2/pingfyd-runtime. Every claim below names its evidence in the same paragraph: a file in the tree, a tag, a commit count, an issue number. Where the record is silent, the article says so and moves on.
 
 ## The problem
 
 Most applications store current state and treat the stored value as the truth. A row in a table says an order is paid. A second copy of that table, kept by another service, says the order is unpaid. Neither row carries its history, so neither row can settle the disagreement. An operator picks the copy that looks healthier and moves on, and the pick leaves no trace.
 
-crx-runtime starts from the other end. History is the record: an append-only sequence of events that is never altered after the fact. Current state is a projection computed from that history by replay. When two copies disagree, the check is mechanical. Replay both histories, hash the results, and compare. The copy whose state reproduces from its own history is the one with evidence behind it.
+pingfyd-runtime starts from the other end. History is the record: an append-only sequence of events that is never altered after the fact. Current state is a projection computed from that history by replay. When two copies disagree, the check is mechanical. Replay both histories, hash the results, and compare. The copy whose state reproduces from its own history is the one with evidence behind it.
 
-## What crx-runtime is
+## What pingfyd-runtime is
 
-crx-runtime is a kernel for event-sourced systems, written in JavaScript and TypeScript. A commit service accepts events, canonicalizes each one, checks the new commit against the lineage graph, and appends it. The lineage graph is a directed acyclic graph: no artifact can be its own ancestor, and no child can carry a duplicate parent edge. State is derived by replaying the graph, and canonical hashing gives commits and derived states fingerprints that a second machine can reproduce on its own.
+pingfyd-runtime is a kernel for event-sourced systems, written in JavaScript and TypeScript. A commit service accepts events, canonicalizes each one, checks the new commit against the lineage graph, and appends it. The lineage graph is a directed acyclic graph: no artifact can be its own ancestor, and no child can carry a duplicate parent edge. State is derived by replaying the graph, and canonical hashing gives commits and derived states fingerprints that a second machine can reproduce on its own.
 
 The repository went public on 7 May 2026, and its first commit is dated the same day. The history holds 21 commits, all of them mine. The repo topics include audit-trail, canonical-hashing, dag-validation, deterministic-replay, evidence, knowledge-graph, and replay-kernel.
 
@@ -61,8 +61,8 @@ Scale is the open question. Twenty-one commits and a small replay corpus show th
 Clone the repository and run it on your own machine:
 
 ```bash
-git clone https://github.com/ngesk2/crx-runtime
-cd crx-runtime/kernel/commit-service
+git clone https://github.com/ngesk2/pingfyd-runtime
+cd pingfyd-runtime/kernel/commit-service
 npm install
 npm run dev
 ```
@@ -90,4 +90,4 @@ Writing the gaps down beat working around them. SECURITY.md says what a solo pro
 
 A derived state that cannot be recomputed is a claim, and the repo treats it that way. The replay proof expected in every pull request exists because my own changes are the ones I trust least without a hash to compare.
 
-The next entries in the record are already named. The license decision sits in issue #4. The witness module is specified in Axiom 8 and absent from the commit service. Both will arrive the same way everything else in this project has arrived, as commits in https://github.com/ngesk2/crx-runtime, where the evidence for them will sit next to the evidence for everything claimed above.
+The next entries in the record are already named. The license decision sits in issue #4. The witness module is specified in Axiom 8 and absent from the commit service. Both will arrive the same way everything else in this project has arrived, as commits in https://github.com/ngesk2/pingfyd-runtime, where the evidence for them will sit next to the evidence for everything claimed above.

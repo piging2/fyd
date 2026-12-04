@@ -9,6 +9,8 @@ export interface BuildLogEntry {
 }
 
 export const buildLog: BuildLogEntry[] = [
+  { date: "2026-12-04", sha: "b662fb9a43", title: "Blog: pingfyd-runtime launch article, first publication (growth program Phase 3)" },
+  { date: "2026-12-04", sha: "9c256f678b", title: "Open source page for pingfyd-runtime (fan-out lane 5) + build log refresh" },
   { date: "2026-12-04", sha: "9c89f0a633", title: "Home hero: primary call to action is the contact step (fan-out lane 1)" },
   { date: "2026-12-04", sha: "6fbc9783fe", title: "Build log: refresh module to current production head; trim page description under the cap" },
   { date: "2026-12-03", sha: "3052656186", title: "Open: build log page generated from the deployment record (sitemap fyd.sitemap@5)" },

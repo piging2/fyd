@@ -13,11 +13,11 @@ const siteUrl =
     ? "https://" + process.env.VERCEL_URL
     : "https://pingfyd.com");
 
-const TITLE = "Open Source: crx-runtime, the PING Replay Kernel";
+const TITLE = "Open Source: PingFyd Runtime, the PING Replay Kernel";
 const DESCRIPTION =
-  "PingFyd's open source: crx-runtime, the deterministic replay kernel behind our evidence systems, its constitution, object model, and proofs, public on GitHub.";
+  "PingFyd's open source: pingfyd-runtime, the deterministic replay kernel behind our evidence systems, its constitution, object model, and proofs, public on GitHub.";
 
-const REPO = "https://github.com/ngesk2/crx-runtime";
+const REPO = "https://github.com/ngesk2/pingfyd-runtime";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -64,7 +64,7 @@ export default function OpenSourcePage() {
             The kernel is public. Read the constitution.
           </h1>
           <p className="mt-5 max-w-2xl text-lg text-text-on-dark/90">
-            crx-runtime is the deterministic replay kernel for PingFyd's evidence and knowledge
+            pingfyd-runtime is the deterministic replay kernel for PingFyd's evidence and knowledge
             systems: a constitutional object model, canonical hashing, a DAG-validated commit
             service, and revocation and witness evidence, built so small-business automation can
             be replayed and audited instead of trusted on assertion. It is early-stage,
@@ -77,7 +77,7 @@ export default function OpenSourcePage() {
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center rounded-full bg-honey px-8 py-2 text-center font-semibold text-honey-foreground transition-colors hover:bg-honey-hover"
             >
-              ngesk2/crx-runtime on GitHub
+              ngesk2/pingfyd-runtime on GitHub
             </a>
           </p>
         </Container>
@@ -119,7 +119,7 @@ export default function OpenSourcePage() {
             directory:
           </p>
           <pre className="mt-4 overflow-x-auto rounded-lg bg-deep p-4 font-mono text-sm text-text-on-dark">
-            git clone https://github.com/ngesk2/crx-runtime.git
+            git clone https://github.com/ngesk2/pingfyd-runtime.git
           </pre>
 
           <h2 className="mt-10 text-2xl font-bold text-text">Status, stated plainly</h2>
