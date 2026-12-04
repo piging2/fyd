@@ -195,20 +195,20 @@ export default async function HomePage() {
                 PingFyd is a front desk and a memory for your business. Your phones get answered, every customer gets followed up with, the busywork gets handled, and your website puts you in front of more of the right people. We film and publish the work as we go, so you can see exactly what you are getting.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
+                <Link
+                  href="/contact"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full bg-honey px-8 py-2 text-center font-semibold text-honey-foreground transition-colors hover:bg-honey-hover"
+                >
+                  Let's talk about your business
+                </Link>
                 <a
                   href={featuredVideo.watchUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full bg-honey px-8 py-2 text-center font-semibold text-honey-foreground transition-colors hover:bg-honey-hover"
+                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-text-on-dark/30 px-8 py-2 text-center font-semibold text-text-on-dark transition-colors hover:bg-text-on-dark/10"
                 >
                   Watch the latest film
                 </a>
-                <Link
-                  href="/blog"
-                  className="inline-flex min-h-12 items-center justify-center rounded-full border border-text-on-dark/30 px-8 py-2 text-center font-semibold text-text-on-dark transition-colors hover:bg-text-on-dark/10"
-                >
-                  Browse engineering notes
-                </Link>
               </div>
               <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm">
                 <Link href="#architecture" className="font-medium text-text-on-dark/70 underline-offset-4 hover:text-honey hover:underline">
@@ -216,6 +216,9 @@ export default async function HomePage() {
                 </Link>
                 <Link href="#ping-social" className="font-medium text-text-on-dark/70 underline-offset-4 hover:text-honey hover:underline">
                   PingFyd
+                </Link>
+                <Link href="/blog" className="font-medium text-text-on-dark/70 underline-offset-4 hover:text-honey hover:underline">
+                  Browse engineering notes
                 </Link>
               </div>
               <p className="mt-4 max-w-xl text-base text-text-on-dark/75" style={{ lineHeight: 'var(--leading-body)' }}>
