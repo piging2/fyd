@@ -54,6 +54,12 @@ const cards = [
     cta: "Read the build log",
   },
   {
+    href: "/open/open-source",
+    title: "Open source",
+    body: "crx-runtime, the deterministic replay kernel behind the evidence systems, is public on GitHub with its constitution, object model, and proofs. Early-stage and single-author, stated plainly.",
+    cta: "Read the kernel",
+  },
+  {
     href: "/tiers",
     title: "The three tiers",
     body: "Self-Hosted at $0, Hosted DIY from $29 a month, and Concierge priced off the owner's hours with the caps printed. The pricing logic is published with the prices.",

@@ -9,6 +9,8 @@ export interface BuildLogEntry {
 }
 
 export const buildLog: BuildLogEntry[] = [
+  { date: "2026-12-04", sha: "9c89f0a633", title: "Home hero: primary call to action is the contact step (fan-out lane 1)" },
+  { date: "2026-12-04", sha: "6fbc9783fe", title: "Build log: refresh module to current production head; trim page description under the cap" },
   { date: "2026-12-03", sha: "3052656186", title: "Open: build log page generated from the deployment record (sitemap fyd.sitemap@5)" },
   { date: "2026-12-03", sha: "b58f270340", title: "Blog: 19 MEDIUM in-article links from the 2026-12-02 linking audit + IndexNow key file for Bing submission" },
   { date: "2026-12-03", sha: "e47032a999", title: "Blog: 18 HIGH in-article links from the 2026-12-02 linking audit" },
@@ -31,5 +33,4 @@ export const buildLog: BuildLogEntry[] = [
   { date: "2026-11-26", sha: "3721cc5b41", title: "Cross-sell YouTube link governed URL form" },
   { date: "2026-11-26", sha: "ee9753507b", title: "Socials governed set + SocialsHub on home and About + WorkOrder id removal" },
   { date: "2026-11-26", sha: "749e50b2dd", title: "Hash removal: concise human representations in visitor copy" },
-  { date: "2026-11-24", sha: "b19d76b27b", title: "Add the AI Workspace tier and the price-book structured data" },
 ];
